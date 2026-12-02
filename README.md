@@ -9,7 +9,7 @@
 
 **DOMAIN**: DATA ANALYTICS
 
-**DURATION**: 6 WEEKS
+**DURATION**: 4 WEEKS
 
 **MENTOR**: NEELA SANTOSH KUMAR
 # 📊 Sentiment Analysis using Natural Language Processing (NLP)
