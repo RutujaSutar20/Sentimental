@@ -3,9 +3,9 @@
 
 **COMPANY**: CODTECH IT SOLUTIONS
 
-**NAME**: Avishkar Vidhate
+**NAME**: Sutar Rutuja 
 
-**INTERN ID**: CITS68
+**INTERN ID**: CMUW8MTF02
 
 **DOMAIN**: DATA ANALYTICS
 
@@ -271,7 +271,7 @@ using Jupyter Notebook or Google Colab.
 
 # 👨‍💻 Author
 
-**Avishkar Vidhate**
+**Rutuja Sutar**
 
 MBA Business Analytics Student
 
